@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>"Nuevo juego de piedra, papel o tijera"</title>
+            <script>
+                let player = 0
+                let computer = 2
+                let max = 3
+                let min = 1
+                player = prompt ("Elige piedra, papel o tijera")
+
+                // 1 es piedra, 2 es papel, 3 es tijera 
+                if (player == 1) {
+                    alert ("Elegiste piedra")
+                } else if (player == 2) {
+                    alert ("Elegiste papel")
+                } else if (player == 3) {
+                    alert ("Elegiste tijera")
+                } else {
+                    alert ("No elegiste nada")
+                }
+
+
+                 if (computer == 1) {
+                    alert ("Computer elegio piedra")
+                } else if (computer == 2) {
+                    alert ("Computer elegio papel")
+                } else if (computer == 3) {
+                    alert ("Computer elegio tijera")
+                } else {
+                    alert ("Computer no elegio nada")
+                }
+
+                // COMBATE
+
+                if (player == 1 && computer == 3) {
+                    alert ("Tu ganaste")
+                } else if (player == 2 && computer == 1) {
+                    alert ("Tu ganaste")
+                } else if (player == 3 && computer ==2) {
+                    alert ("Tu ganastes")
+                } else if (player == computer) {
+                    alert ("Empate")
+                } else {
+                    alert ("Tu perdiste")
+                }
+                
+            </script>
+    </head>
+
+    <body>
+        <h1>
+            Aqui yo hare mi propio juego desde 0 de piedra papel o tijera
+        </h1>
+        <p>
+            Ahora si, comenzemos
+        </p>
+    </body>
+
+</html>
